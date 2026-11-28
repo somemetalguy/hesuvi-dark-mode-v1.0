@@ -9,4 +9,4 @@ Key Features
 • Equalization & Tuning: Includes a graphic equalizer, support for over 1,000 headphone presets (such as AutoEQ), crossfeed, and speaker position adjustments.
 • Custom HRTFs & BRIRs: Lets you load personal impulse responses created with tools like Mesh2HRTF or Impulcifer.
 • File Virtualization: Tools like HeSuVi File Virtualizer can pre-process 7.1 surround media files into binaural stereo tracks for offline or portable playback.
-You can download it from HeSuV.net or SourceForge.
+You can download the default from HeSuVi.net or SourceForge.
